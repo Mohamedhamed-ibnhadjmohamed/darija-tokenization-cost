@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Project data & artifacts (keep structure, ignore large/local contents)
+data/raw/*
+!data/raw/
+data/processed/*
+!data/processed/
+data/external/*
+!data/external/
+models/*
+!models/
+
+# Results (keep generated outputs out of git by default)
+results/figures/*
+!results/figures/
+results/tables/*
+!results/tables/
+
+# Environment / secrets
+.env
+.env.*
+*.local.yaml
+*.parquet
+

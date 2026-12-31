@@ -1,0 +1,4 @@
+model,price_input_usd_per_1m,price_output_usd_per_1m,source,date_verified,note
+gpt-4o-mini,0.15,0.60,https://platform.openai.com/docs/pricing,2026-12-19,Tarif standard short context
+gpt-4.1-mini,0.40,1.60,https://platform.openai.com/docs/pricing,2026-12-19,Tarif standard
+gpt-4o,2.50,10.00,https://platform.openai.com/docs/pricing,2026-12-19,Tarif standard
